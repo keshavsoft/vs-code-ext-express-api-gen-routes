@@ -6,17 +6,6 @@ Quickly create Express sub-routes and automatically fix missing route code direc
 
 ---
 
-# ✨ Overview
-
-**vs-code-ext-express-api-gen-routes** is a Visual Studio Code extension developed by **KeshavSoft** for improving Express.js route management and reducing manual backend maintenance.
-
-This extension focuses on two important developer tasks:
-
-* Creating modular sub-routes automatically
-* Fixing incomplete or broken route files instantly
-
----
-
 # 🎯 Main Features
 
 ## ➕ addSubRoute
@@ -66,64 +55,25 @@ The extension automatically regenerates required code sections and fixes structu
 
 ---
 
-# ⚡ Features
-
-✅ Create Express sub-routes instantly
-✅ Auto-fix broken or incomplete route files
-✅ Reduce repetitive backend coding
-✅ Modular Express architecture support
-✅ VS Code Explorer integration
-✅ Faster Node.js API development
-✅ Beginner-friendly workflow
-
----
-
-# 🖼️ Workflow
-
-## addSubRoute
-
-1. Right-click a folder or file
-2. Select:
-
-```bash id="5j4px2"
-addSubRoute
-```
-
-3. Enter sub-route name
-4. Extension generates route structure automatically
-
----
-
-## fix
-
-1. Open broken route file
-2. Click:
-
-```bash id="rq3v6m"
-fix
-```
-
-3. Extension scans the file
-4. Missing code is regenerated automatically
-
----
-
 # 📁 Folder Structure
 
-```bash id="y6w4ha"
-vs-code-ext-express-api-gen-routes
+```bash id="n6y4qp"
+vs-code-ext-boilerplate
 │
 ├── .vscode
-├── archive
-├── Docs
+├── Config
+├── Public
 ├── node_modules
-├── src
-├── test
-│
-├── extension.js
+├── .env
+├── .env.local
+├── app.js
+├── config.json
+├── configLoader.js
+├── package-lock.json
 ├── package.json
-├── README.md
-└── CHANGELOG.md
+├── port.js
+├── routes.js
+└── server.js
 ```
 
 ---
@@ -149,10 +99,11 @@ vs-code-ext-express-api-gen-routes
 
 # 🧠 Built With
 
-* Node.js
-* Express.js
+* Node.js (https://nodejs.org)
+* Express.js (https://expressjs.com)
+* VS Code Extension API (https://code.visualstudio.com/)
 * JavaScript
-* VS Code Extension API
+* HTML5
 
 ---
 
@@ -162,16 +113,28 @@ MIT License
 
 ---
 
-# 👨‍💻 Author
+# Support
 
-Developed by **KeshavSoft**
+* ⭐ Star the Repository
 
----
+  ```md
+  (https://github.com/keshavsoft/vs-code-ext-express-api-gen-routes)
+  ```
 
-# ⭐ Support
+* 🍴 Fork the Repository
 
-If you like this project:
+  ```md
+  (https://github.com/your-username/vs-code-ext-express-api-gen-routes/fork)
+  ```
 
-* ⭐ Star the repository
-* 🍴 Fork the project
-* 🚀 Share with developers
+* 🚀 Share with Developers
+
+  ```md
+  (https://marketplace.visualstudio.com/items?itemName=KeshavSoft.vs-code-ext-express-api-gen-routes)
+  ```
+
+* 🛒 VS Code Marketplace Extension
+
+  ```md
+  (https://marketplace.visualstudio.com/items?itemName=KeshavSoft.vs-code-ext-express-api-gen-routes)
+  ```
